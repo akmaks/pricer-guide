@@ -1,0 +1,81 @@
+{{template "head" .}}
+<div class="wrap single">
+<main>
+<div class="hero"><h1>{{t "f.h1"}}</h1><p>{{t "f.p"}}</p></div>
+
+<section id="how">
+  <h2>{{t "f.how.h"}}</h2>
+  <p class="lead">{{t "f.how.lead"}}</p>
+  <ol class="steps">
+    <li><b class="t">{{t "f.how.s1.t"}}</b>{{t "f.how.s1.p"}}</li>
+    <li><b class="t">{{t "f.how.s2.t"}}</b>{{t "f.how.s2.p"}}</li>
+    <li><b class="t">{{t "f.how.s3.t"}}</b>{{t "f.how.s3.p"}}</li>
+  </ol>
+  <div class="note">{{t "f.how.note"}}</div>
+</section>
+
+<section id="gives">
+  <h2>{{t "f.gives.h"}}</h2>
+  <div class="cards">
+    <div class="card"><h3>{{t "f.gives.c1.h"}}</h3><p>{{t "f.gives.c1.p"}}</p></div>
+    <div class="card"><h3>{{t "f.gives.c2.h"}}</h3><p>{{t "f.gives.c2.p"}}</p></div>
+    <div class="card"><h3>{{t "f.gives.c3.h"}}</h3><p>{{t "f.gives.c3.p"}}</p></div>
+    <div class="card"><h3>{{t "f.gives.c4.h"}}</h3><p>{{t "f.gives.c4.p"}}</p></div>
+  </div>
+  <div class="note">{{t "what.note"}}</div>
+</section>
+
+<section id="tools">
+  <h2>{{t "f.tools.h"}}</h2>
+  <p class="lead">{{t "f.tools.lead"}}</p>
+
+  <h3>{{t "f.g1.h"}}</h3>
+  <table>
+    <tr><th>{{t "f.col.tool"}}</th><th>{{t "f.col.what"}}</th></tr>
+    <tr><td><code>search_offers</code></td><td>{{t "f.t.search"}}</td></tr>
+    <tr><td><code>list_suppliers</code></td><td>{{t "f.t.suppliers"}}</td></tr>
+    <tr><td><code>list_sources</code></td><td>{{t "f.t.sources"}}</td></tr>
+  </table>
+
+  <h3>{{t "f.g2.h"}}</h3>
+  <table>
+    <tr><th>{{t "f.col.tool"}}</th><th>{{t "f.col.what"}}</th></tr>
+    <tr><td><code>import_price_list</code></td><td>{{t "f.t.import"}}</td></tr>
+    <tr><td><code>map_price_list</code></td><td>{{t "f.t.map"}}</td></tr>
+    <tr><td><code>request_upload</code></td><td>{{t "f.t.upload"}}</td></tr>
+    <tr><td><code>submit_offers</code></td><td>{{t "f.t.submit"}}</td></tr>
+  </table>
+
+  <h3>{{t "f.g3.h"}}</h3>
+  <table>
+    <tr><th>{{t "f.col.tool"}}</th><th>{{t "f.col.what"}}</th></tr>
+    <tr><td><code>submit_customer_request</code></td><td>{{t "f.t.req"}}</td></tr>
+    <tr><td><code>list_customer_requests</code></td><td>{{t "f.t.reqlist"}}</td></tr>
+    <tr><td><code>close_customer_request</code></td><td>{{t "f.t.reqclose"}}</td></tr>
+  </table>
+</section>
+
+<section id="day">
+  <h2>{{t "f.day.h"}}</h2>
+  <div class="say"><b>{{t "f.you"}}</b> {{t "f.day.q1"}}<br><b>{{t "f.agent"}}</b> {{t "f.day.a1"}}</div>
+  <div class="say"><b>{{t "f.you"}}</b> {{t "f.day.q2"}}<br><b>{{t "f.agent"}}</b> {{t "f.day.a2"}}</div>
+  <div class="say"><b>{{t "f.you"}}</b> {{t "f.day.q3"}}<br><b>{{t "f.agent"}}</b> {{t "f.day.a3"}}</div>
+</section>
+
+<section id="limits">
+  <h2>{{t "f.no.h"}}</h2>
+  <ul>
+    <li>{{t "f.no.1"}}</li>
+    <li>{{t "f.no.2"}}</li>
+    <li>{{t "f.no.3"}}</li>
+  </ul>
+</section>
+
+<section id="start">
+  <h2>{{t "home.guide.h"}}</h2>
+  <p class="lead">{{t "home.guide.p"}}</p>
+  <p><a class="btn" href="{{.GuidePath}}">{{t "home.cta"}}</a></p>
+</section>
+</main>
+</div>
+{{template "foot" .}}

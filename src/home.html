@@ -1,0 +1,25 @@
+{{template "head" .}}
+<div class="wrap single">
+<main>
+<div class="hero"><h1>{{t "home.h1"}}</h1><p>{{t "home.p"}}</p>
+  <p><a class="btn" href="{{.GuidePath}}">{{t "home.cta"}}</a><a class="btn ghost" href="{{.FeaturesPath}}">{{t "nav.features"}}</a></p></div>
+
+<section id="what">
+  <h2>{{t "what.h"}}</h2>
+  <div class="cards">
+    <div class="card"><h3>{{t "what.c1.h"}}</h3><p>{{t "what.c1.p"}}</p></div>
+    <div class="card"><h3>{{t "what.c2.h"}}</h3><p>{{t "what.c2.p"}}</p></div>
+    <div class="card"><h3>{{t "what.c3.h"}}</h3><p>{{t "what.c3.p"}}</p></div>
+    <div class="card"><h3>{{t "what.c4.h"}}</h3><p>{{t "what.c4.p"}}</p></div>
+  </div>
+  <div class="note">{{t "what.note"}}</div>
+</section>
+
+<section id="start">
+  <h2>{{t "home.guide.h"}}</h2>
+  <p class="lead">{{t "home.guide.p"}}</p>
+  <p><a class="btn" href="{{.GuidePath}}">{{t "home.cta"}}</a></p>
+</section>
+</main>
+</div>
+{{template "foot" .}}

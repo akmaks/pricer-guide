@@ -1,0 +1,22 @@
+{{define "head"}}<!DOCTYPE html>
+<html lang="{{.Lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{{t .Title}}</title>
+<link rel="stylesheet" href="/guide/style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <span class="brand">Pricer<b>.</b></span>
+  <span class="menu"><a href="{{.HomePath}}"{{if eq .Kind "home"}} aria-current="page"{{end}}>{{t "nav.home"}}</a><a href="{{.FeaturesPath}}"{{if eq .Kind "features"}} aria-current="page"{{end}}>{{t "nav.features"}}</a><a href="{{.GuidePath}}"{{if eq .Kind "guide"}} aria-current="page"{{end}}>{{t "nav.guide"}}</a></span>
+  <span class="lang">{{range .Langs}}<a href="{{.Path}}"{{if .Current}} aria-current="page"{{end}}>{{.Label}}</a>{{end}}</span>
+</div></header>
+{{end}}
+{{define "foot"}}
+<footer>Pricer</footer>
+<script src="/guide/app.js"></script>
+</body>
+</html>
+{{end}}

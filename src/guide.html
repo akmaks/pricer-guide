@@ -1,0 +1,94 @@
+{{template "head" .}}
+<div class="wrap">
+<nav class="toc">
+  <a href="#connect">{{t "nav.connect"}}</a>
+  <a href="#skills">{{t "nav.skills"}}</a>
+  <a href="#use">{{t "nav.use"}}</a>
+  <a href="#daily">{{t "nav.daily"}}</a>
+  <a href="#help">{{t "nav.help"}}</a>
+</nav>
+
+<main>
+<div class="hero"><h1>{{t "guide.h1"}}</h1><p>{{t "guide.p"}}</p></div>
+
+<section id="connect">
+  <h2>{{t "conn.h"}}</h2>
+  <p class="lead">{{t "conn.lead"}}</p>
+  <ol class="steps">
+    <li><b class="t">{{t "conn.s1.t"}}</b>{{t "conn.s1.p"}}{{shot "01-connectors.png" "shot.connectors"}}</li>
+    <li><b class="t">{{t "conn.s2.t"}}</b>{{t "conn.s2.p1"}}
+      <div class="copy" data-copy="{{.MCPURL}}"><span>{{.MCPURL}}</span><button data-done="{{t "copied"}}">{{t "copy"}}</button></div>
+      {{t "conn.s2.p2"}}{{shot "02-add-connector.png" "shot.add"}}
+      <div class="note">{{t "conn.s2.note"}}</div></li>
+    <li><b class="t">{{t "conn.s3.t"}}</b>{{t "conn.s3.p"}}{{shot "03-login.png" "shot.login"}}</li>
+    <li><b class="t">{{t "conn.s4.t"}}</b>{{t "conn.s4.p"}}{{shot "04-connected.png" "shot.connected"}}{{shot "05-tools.png" "shot.tools"}}</li>
+    <li><b class="t">{{t "conn.s5.t"}}</b>{{t "conn.s5.p1"}}{{say "q.suppliers"}}{{t "conn.s5.p2"}}{{shot "06-check.png" "shot.check"}}</li>
+  </ol>
+</section>
+
+<section id="skills">
+  <h2>{{t "skills.h"}}</h2>
+  <p class="lead">{{t "skills.lead"}}</p>
+  <p>
+    <a class="btn" href="/guide/skills/pricer-search.zip">{{t "skills.b1"}}</a>
+    <a class="btn" href="/guide/skills/pricer-price-lists.zip">{{t "skills.b2"}}</a>
+    <a class="btn" href="/guide/skills/pricer-customer-requests.zip">{{t "skills.b3"}}</a>
+  </p>
+  <ol class="steps">
+    <li><b class="t">{{t "skills.s1.t"}}</b>{{t "skills.s1.p"}}</li>
+    <li><b class="t">{{t "skills.s2.t"}}</b>{{t "skills.s2.p"}}{{shot "07-skills.png" "shot.skills"}}</li>
+    <li><b class="t">{{t "skills.s3.t"}}</b></li>
+  </ol>
+</section>
+
+<section id="use">
+  <h2>{{t "use.h"}}</h2>
+  <p class="lead">{{t "use.lead"}}</p>
+
+  <h3>{{t "use.prices.h"}}</h3>
+  {{say "q.redmi"}}{{say "q.iphone"}}
+  <p>{{t "use.prices.p"}}</p>
+  {{shot "08-search.png" "shot.search"}}
+  <table>
+    <tr><th>{{t "tbl.type"}}</th><th>{{t "tbl.what"}}</th></tr>
+    <tr><td>{{t "tbl.supplier"}}</td><td>{{t "tbl.supplier.p"}}</td></tr>
+    <tr><td>{{t "tbl.shop"}}</td><td>{{t "tbl.shop.p"}}</td></tr>
+    <tr><td>{{t "tbl.agg"}}</td><td>{{t "tbl.agg.p"}}</td></tr>
+  </table>
+
+  <h3>{{t "use.upload.h"}}</h3>
+  {{say "q.upload"}}
+  <p>{{t "use.upload.p"}}</p>
+  {{shot "09-price-list.png" "shot.pricelist"}}
+  <div class="note">{{t "use.upload.note"}}</div>
+
+  <h3>{{t "use.req.h"}}</h3>
+  {{say "q.req1"}}{{say "q.req2"}}
+  <p>{{t "use.req.p"}}</p>
+  {{shot "10-requests.png" "shot.requests"}}
+</section>
+
+<section id="daily">
+  <h2>{{t "daily.h"}}</h2>
+  <p>{{t "daily.p1"}}</p>
+  {{say "q.refresh"}}
+  <p>{{t "daily.p2"}}</p>
+</section>
+
+<section id="help">
+  <h2>{{t "help.h"}}</h2>
+  <table>
+    <tr><th>{{t "help.c1"}}</th><th>{{t "help.c2"}}</th></tr>
+    <tr><td>{{t "help.r1.a"}}</td><td>{{t "help.r1.b"}}</td></tr>
+    <tr><td>{{t "help.r2.a"}}</td><td>{{t "help.r2.b"}}</td></tr>
+    <tr><td>{{t "help.r3.a"}}</td><td>{{t "help.r3.b"}}</td></tr>
+    <tr><td>{{t "help.r4.a"}}</td><td>{{t "help.r4.b"}}</td></tr>
+    <tr><td>{{t "help.r5.a"}}</td><td>{{t "help.r5.b"}}</td></tr>
+    <tr><td>{{t "help.r6.a"}}</td><td>{{t "help.r6.b"}}</td></tr>
+  </table>
+  <div class="note">{{t "help.note"}}</div>
+</section>
+</main>
+</div>
+
+{{template "foot" .}}
