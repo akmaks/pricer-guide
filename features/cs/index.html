@@ -1,0 +1,103 @@
+
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pricer — možnosti a nástroje jednoduše</title>
+<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <span class="brand">Pricer<b>.</b></span>
+  <span class="menu"><a href="/pricer-guide/cs">Možnosti</a><a href="/pricer-guide/features/cs" aria-current="page">Nástroje</a><a href="/pricer-guide/guide/cs">Návod</a></span>
+  <span class="lang"><a href="/pricer-guide/features">RU</a><a href="/pricer-guide/features/cs" aria-current="page">CS</a><a href="/pricer-guide/features/en">EN</a></span>
+</div></header>
+
+<div class="wrap single">
+<main>
+<div class="hero"><h1>Co Pricer umí — jednoduše</h1><p>Pricer je sada nástrojů pro vašeho AI agenta. Agent je používá sám, vy se jen ptáte běžnou řečí.</p></div>
+
+<section id="how">
+  <h2>Jak to funguje</h2>
+  <p class="lead">Agent je váš pomocník v Claude, ChatGPT nebo Codexu. Pricer pro vás nemá žádná tlačítka: dává agentovi nástroje.</p>
+  <ol class="steps">
+    <li><b class="t">Řeknete, co potřebujete</b>Například: „Najdi ceny iPhonu 16 128GB“ nebo „Nahraj čerstvý ceník z e-mailu“. Názvy nástrojů znát nemusíte.</li>
+    <li><b class="t">Agent vybere nástroje</b>Sám rozhodne, co a v jakém pořadí použít: najít ceny, přečíst e-mail, nahrát ceník, připomenout zákazníka.</li>
+    <li><b class="t">Pricer odpoví ověřenými daty</b>Agent z odpovědí složí tabulku v eurech a vysvětlí ji. Podle potřeby pokračuje: upřesní, porovná, připraví odpověď zákazníkovi.</li>
+  </ol>
+  <div class="note"><b>E-maily a soubory zůstávají u agenta.</b> Pokud jste agentovi připojili poštu nebo dali soubor, e-mail čte on a Pricer dostane jen řádky ceníku nebo text poptávky. Pricer sám nic neodesílá ani nemaže.</div>
+</section>
+
+<section id="gives">
+  <h2>Co vám to dává</h2>
+  <div class="cards">
+    <div class="card"><h3>Šetří čas</h3><p>Ceny dodavatelů a obchodů v jedné tabulce za 10–40 sekund, bez desítky otevřených záložek.</p></div>
+    <div class="card"><h3>Číslům lze věřit</h3><p>V databázi jsou jen ceny, které se doslova našly v e-mailu, souboru nebo na stránce obchodu.</p></div>
+    <div class="card"><h3>Nic se neztratí</h3><p>Ceníky se hromadí v databázi, u každé ceny je vidět datum. Poptávka zákazníka nepropadne: 7 dní vám ji Pricer připomíná.</p></div>
+    <div class="card"><h3>Rozhodnutí hned</h3><p>Agent porovná nákupní cenu s maloobchodní a řekne, zda je nabídka dodavatele výhodná.</p></div>
+  </div>
+  <div class="note"><b>Žádná vymyšlená cena.</b> Pricer přijme cenu, jen když je doslova na stránce obchodu nebo v ceníku.</div>
+</section>
+
+<section id="tools">
+  <h2>Nástroje Pricer</h2>
+  <p class="lead">Deset nástrojů ve třech skupinách. Žádat je jménem není potřeba: názvy uvádíme, abyste je poznali v odpovědích agenta.</p>
+
+  <h3>Hledání a přehledy</h3>
+  <table>
+    <tr><th>Nástroj</th><th>Co dělá</th></tr>
+    <tr><td><code>search_offers</code></td><td>Hlavní. Hledá ceny zboží podle názvu, čísla nebo čárového kódu: u vašich dodavatelů i v obchodech na heureka.cz a idealo.de. Zároveň připomene, pokud toto zboží zákazník poptával.</td></tr>
+    <tr><td><code>list_suppliers</code></td><td>Ukáže, jací dodavatelé a obchody jsou v databázi, kolik má každý nabídek a kdy byl poslední ceník.</td></tr>
+    <tr><td><code>list_sources</code></td><td>Ukáže, kde Pricer hledá ceny naživo a podle čeho: podle názvu nebo čárového kódu.</td></tr>
+  </table>
+
+  <h3>Ceníky dodavatelů</h3>
+  <table>
+    <tr><th>Nástroj</th><th>Co dělá</th></tr>
+    <tr><td><code>import_price_list</code></td><td>Nahraje ceník z Excelu nebo CSV: sám najde sloupce, přečte ceny a zkontroluje každý řádek.</td></tr>
+    <tr><td><code>map_price_list</code></td><td>Potřebný, když sloupce nejsou jasné: vy poradíte, kde je název a kde cena. Pamatuje se pro další ceníky dodavatele.</td></tr>
+    <tr><td><code>request_upload</code></td><td>Vydá odkaz na 20 minut pro nahrání souboru (do 10 MB), když ho z chatu nelze předat.</td></tr>
+    <tr><td><code>submit_offers</code></td><td>Nahraje ceník z PDF, obrázku nebo textu e-mailu. Každá cena se ověří podle zdrojového textu; pokud se doslova neshoduje, řádek se odmítne.</td></tr>
+  </table>
+
+  <h3>Poptávky zákazníků</h3>
+  <table>
+    <tr><th>Nástroj</th><th>Co dělá</th></tr>
+    <tr><td><code>submit_customer_request</code></td><td>Zapíše, že zákazník žádá cenu: kdo, co, kolik a do kdy. Opakovaný e-mail poptávku prodlouží.</td></tr>
+    <tr><td><code>list_customer_requests</code></td><td>Ukáže otevřené poptávky za posledních 7 dní a kolik dní zbývá do konce připomínání.</td></tr>
+    <tr><td><code>close_customer_request</code></td><td>Zavře poptávku, když už zákazníkovi odpověděli, aby se dál nepřipomínala.</td></tr>
+  </table>
+</section>
+
+<section id="day">
+  <h2>Jeden den s Pricerem</h2>
+  <div class="say"><b>Vy:</b> Zkontroluj poštu: kdo ze zákazníků žádal cenu?<br><b>Agent:</b> přečte e-maily, zapíše poptávky do Pricer (<code>submit_customer_request</code>) a ukáže seznam.</div>
+  <div class="say"><b>Vy:</b> Najdi v poště čerstvý ceník dodavatele a nahraj ho.<br><b>Agent:</b> najde e-mail, předá ceník Pricer a oznámí: kolik řádků přibylo, aktualizovalo se, odmítlo. Pokud je v ceníku zboží, které zákazník čeká, připomene to.</div>
+  <div class="say"><b>Vy:</b> Je nabídka dodavatele na iPhone 16 128GB Black výhodná?<br><b>Agent:</b> spustí hledání (<code>search_offers</code>) a odpoví tabulkou: cena dodavatele, ceny obchodů, rozdíl.</div>
+</section>
+
+<section id="limits">
+  <h2>Co Pricer nedělá</h2>
+  <ul>
+    <li>Neodpovídá zákazníkům ani dodavatelům a nemaže e-maily.</li>
+    <li>Nehledá ceny nikde jinde než ve vaší databázi, na heureka.cz a idealo.de.</li>
+    <li>Nepočítá za vás DPH ani marži: ukazuje cenu tak, jak je.</li>
+  </ul>
+</section>
+
+<section id="start">
+  <h2>Začněte návodem</h2>
+  <p class="lead">Připojení zabere asi tři minuty. Osobní klíč vám předá administrátor.</p>
+  <p><a class="btn" href="/pricer-guide/guide/cs">Jak se připojit</a></p>
+</section>
+</main>
+</div>
+
+<footer>Pricer</footer>
+<script src="/pricer-guide/guide/app.js"></script>
+</body>
+</html>
+

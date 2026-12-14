@@ -1,0 +1,103 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pricer — features and tools in plain words</title>
+<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <span class="brand">Pricer<b>.</b></span>
+  <span class="menu"><a href="/pricer-guide/en">Features</a><a href="/pricer-guide/features/en" aria-current="page">Tools</a><a href="/pricer-guide/guide/en">Guide</a></span>
+  <span class="lang"><a href="/pricer-guide/features">RU</a><a href="/pricer-guide/features/cs">CS</a><a href="/pricer-guide/features/en" aria-current="page">EN</a></span>
+</div></header>
+
+<div class="wrap single">
+<main>
+<div class="hero"><h1>What Pricer does — in plain words</h1><p>Pricer is a set of tools for your AI agent. The agent picks them up on its own; you just ask in plain words.</p></div>
+
+<section id="how">
+  <h2>How it works</h2>
+  <p class="lead">The agent is your assistant in Claude, ChatGPT or Codex. Pricer has no buttons for you: it gives the agent tools.</p>
+  <ol class="steps">
+    <li><b class="t">You say what you need</b>For example: “Find prices for iPhone 16 128GB” or “Upload the latest price list from my email”. You don't need to know tool names.</li>
+    <li><b class="t">The agent picks the tools</b>It decides what to use and in what order: find prices, read an email, upload a price list, remind you about a customer.</li>
+    <li><b class="t">Pricer answers with verified data</b>The agent turns the answers into a table in euros and explains it. If needed, it keeps going: clarifies, compares, drafts a reply to the customer.</li>
+  </ol>
+  <div class="note"><b>Email and files stay with the agent.</b> If you connected your email or gave a file, the agent reads it, and Pricer receives only the price list rows or the request text. Pricer never sends or deletes anything on its own.</div>
+</section>
+
+<section id="gives">
+  <h2>What you get</h2>
+  <div class="cards">
+    <div class="card"><h3>Saves time</h3><p>Supplier and shop prices in one table in 10–40 seconds, without a dozen open tabs.</p></div>
+    <div class="card"><h3>Numbers you can trust</h3><p>The database holds only prices found word for word in an email, a file or a shop page.</p></div>
+    <div class="card"><h3>Nothing gets lost</h3><p>Price lists accumulate in the database, every price shows its date. A customer request won't be forgotten: Pricer reminds you for 7 days.</p></div>
+    <div class="card"><h3>A decision right away</h3><p>The agent compares the purchase price with retail and tells you whether the supplier's offer is good.</p></div>
+  </div>
+  <div class="note"><b>Not a single made-up price.</b> Pricer accepts a price only if it appears word for word on the shop page or in the price list.</div>
+</section>
+
+<section id="tools">
+  <h2>Pricer tools</h2>
+  <p class="lead">Ten tools in three groups. You don't need to ask for them by name: the names are listed so you can recognise them in the agent's replies.</p>
+
+  <h3>Search and overview</h3>
+  <table>
+    <tr><th>Tool</th><th>What it does</th></tr>
+    <tr><td><code>search_offers</code></td><td>The main one. Finds prices for a product by name, article number or barcode: at your suppliers and in shops on heureka.cz and idealo.de. Also reminds you if a customer asked for this product.</td></tr>
+    <tr><td><code>list_suppliers</code></td><td>Shows which suppliers and shops are in the database, how many offers each has and when the last price list arrived.</td></tr>
+    <tr><td><code>list_sources</code></td><td>Shows where Pricer looks up prices live and by what: name or barcode.</td></tr>
+  </table>
+
+  <h3>Supplier price lists</h3>
+  <table>
+    <tr><th>Tool</th><th>What it does</th></tr>
+    <tr><td><code>import_price_list</code></td><td>Uploads a price list from Excel or CSV: finds the columns itself, reads the prices and checks every row.</td></tr>
+    <tr><td><code>map_price_list</code></td><td>Needed when the columns aren't clear: you point out where the name and the price are. Remembered for the supplier's next price lists.</td></tr>
+    <tr><td><code>request_upload</code></td><td>Gives a 20-minute link to upload a file (up to 10 MB) when the chat can't pass the file.</td></tr>
+    <tr><td><code>submit_offers</code></td><td>Uploads a price list from a PDF, an image or email text. Every price is checked against the source text; if it doesn't match word for word, the row is rejected.</td></tr>
+  </table>
+
+  <h3>Customer requests</h3>
+  <table>
+    <tr><th>Tool</th><th>What it does</th></tr>
+    <tr><td><code>submit_customer_request</code></td><td>Records that a customer asks for a price: who, what, how many and by when. A repeated email extends the request.</td></tr>
+    <tr><td><code>list_customer_requests</code></td><td>Shows open requests from the last 7 days and how many days of reminders are left.</td></tr>
+    <tr><td><code>close_customer_request</code></td><td>Closes a request once the customer has been answered, so it stops showing up.</td></tr>
+  </table>
+</section>
+
+<section id="day">
+  <h2>A day with Pricer</h2>
+  <div class="say"><b>You:</b> Check my email: which customers asked for a price?<br><b>Agent:</b> reads the emails, records the requests in Pricer (<code>submit_customer_request</code>) and shows the list.</div>
+  <div class="say"><b>You:</b> Find the latest supplier price list in my email and upload it.<br><b>Agent:</b> finds the email, hands the price list to Pricer and reports how many rows were added, updated, rejected. If the list has a product a customer is waiting for, it reminds you.</div>
+  <div class="say"><b>You:</b> Is the supplier's offer on iPhone 16 128GB Black a good one?<br><b>Agent:</b> runs a search (<code>search_offers</code>) and replies with a table: supplier price, shop prices, the difference.</div>
+</section>
+
+<section id="limits">
+  <h2>What Pricer doesn't do</h2>
+  <ul>
+    <li>It doesn't reply to customers or suppliers and doesn't delete emails.</li>
+    <li>It doesn't look for prices anywhere except your database, heureka.cz and idealo.de.</li>
+    <li>It doesn't work out VAT or margin for you: it shows the price as is.</li>
+  </ul>
+</section>
+
+<section id="start">
+  <h2>Start with the guide</h2>
+  <p class="lead">Connecting takes about three minutes. Your personal key comes from the administrator.</p>
+  <p><a class="btn" href="/pricer-guide/guide/en">How to connect</a></p>
+</section>
+</main>
+</div>
+
+<footer>Pricer</footer>
+<script src="/pricer-guide/guide/app.js"></script>
+</body>
+</html>
+
