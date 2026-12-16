@@ -28,7 +28,7 @@
     <li><b class="t">Agent vybere nástroje</b>Sám rozhodne, co a v jakém pořadí použít: najít ceny, přečíst e-mail, nahrát ceník, připomenout zákazníka.</li>
     <li><b class="t">Pricer odpoví ověřenými daty</b>Agent z odpovědí složí tabulku v eurech a vysvětlí ji. Podle potřeby pokračuje: upřesní, porovná, připraví odpověď zákazníkovi.</li>
   </ol>
-  <div class="note"><b>E-maily a soubory zůstávají u agenta.</b> Pokud jste agentovi připojili poštu nebo dali soubor, e-mail čte on a Pricer dostane jen řádky ceníku nebo text poptávky. Pricer sám nic neodesílá ani nemaže.</div>
+  <div class="note"><b>E-maily a soubory zůstávají u agenta.</b> Pokud jste agentovi připojili poštu nebo dali soubor, e-mail čte on a Pricer dostane jen řádky ceníku nebo text poptávky. Pokud jste Gmail připojili přímo k Priceru, čte jen přílohy s ceníky. Pricer nic neodesílá ani nemaže.</div>
 </section>
 
 <section id="gives">
@@ -44,7 +44,7 @@
 
 <section id="tools">
   <h2>Nástroje Pricer</h2>
-  <p class="lead">Deset nástrojů ve třech skupinách. Žádat je jménem není potřeba: názvy uvádíme, abyste je poznali v odpovědích agenta.</p>
+  <p class="lead">Třináct nástrojů ve čtyřech skupinách. Žádat je jménem není potřeba: názvy uvádíme, abyste je poznali v odpovědích agenta.</p>
 
   <h3>Hledání a přehledy</h3>
   <table>
@@ -70,6 +70,15 @@
     <tr><td><code>list_customer_requests</code></td><td>Ukáže otevřené poptávky za posledních 7 dní a kolik dní zbývá do konce připomínání.</td></tr>
     <tr><td><code>close_customer_request</code></td><td>Zavře poptávku, když už zákazníkovi odpověděli, aby se dál nepřipomínala.</td></tr>
   </table>
+
+  <h3>Pošta</h3>
+  <p>Objeví se, když je připojení pošty pro vaši firmu zapnuté.</p>
+  <table>
+    <tr><th>Nástroj</th><th>Co dělá</th></tr>
+    <tr><td><code>connect_mail</code></td><td>Dá odkaz na 10 minut: přihlásíte se do Gmailu a povolíte Priceru e-maily jen číst. Ceníky v Excelu a CSV z e-mailů se pak nahrávají samy, každých 15 minut.</td></tr>
+    <tr><td><code>mail_status</code></td><td>Ukáže připojené schránky: adresu, zda fungují a kdy je Pricer naposledy četl.</td></tr>
+    <tr><td><code>disconnect_mail</code></td><td>Odpojí schránku: Pricer odvolá přístup u Googlu a smaže klíč. Nahrané ceníky zůstanou.</td></tr>
+  </table>
 </section>
 
 <section id="day">
@@ -82,7 +91,7 @@
 <section id="limits">
   <h2>Co Pricer nedělá</h2>
   <ul>
-    <li>Neodpovídá zákazníkům ani dodavatelům a nemaže e-maily.</li>
+    <li>Neodpovídá zákazníkům ani dodavatelům, nemaže ani neoznačuje e-maily.</li>
     <li>Nehledá ceny nikde jinde než ve vaší databázi, na heureka.cz a idealo.de.</li>
     <li>Nepočítá za vás DPH ani marži: ukazuje cenu tak, jak je.</li>
   </ul>
