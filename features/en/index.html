@@ -28,7 +28,7 @@
     <li><b class="t">The agent picks the tools</b>It decides what to use and in what order: find prices, read an email, upload a price list, remind you about a customer.</li>
     <li><b class="t">Pricer answers with verified data</b>The agent turns the answers into a table in euros and explains it. If needed, it keeps going: clarifies, compares, drafts a reply to the customer.</li>
   </ol>
-  <div class="note"><b>Email and files stay with the agent.</b> If you connected your email or gave a file, the agent reads it, and Pricer receives only the price list rows or the request text. Pricer never sends or deletes anything on its own.</div>
+  <div class="note"><b>Email and files stay with the agent.</b> If you connected your email or gave a file, the agent reads it, and Pricer receives only the price list rows or the request text. If you connected Gmail to Pricer itself, it only reads price list attachments. Pricer never sends or deletes anything.</div>
 </section>
 
 <section id="gives">
@@ -44,7 +44,7 @@
 
 <section id="tools">
   <h2>Pricer tools</h2>
-  <p class="lead">Ten tools in three groups. You don't need to ask for them by name: the names are listed so you can recognise them in the agent's replies.</p>
+  <p class="lead">Thirteen tools in four groups. You don't need to ask for them by name: the names are listed so you can recognise them in the agent's replies.</p>
 
   <h3>Search and overview</h3>
   <table>
@@ -70,6 +70,15 @@
     <tr><td><code>list_customer_requests</code></td><td>Shows open requests from the last 7 days and how many days of reminders are left.</td></tr>
     <tr><td><code>close_customer_request</code></td><td>Closes a request once the customer has been answered, so it stops showing up.</td></tr>
   </table>
+
+  <h3>Mail</h3>
+  <p>Available once mail connection is enabled for your company.</p>
+  <table>
+    <tr><th>Tool</th><th>What it does</th></tr>
+    <tr><td><code>connect_mail</code></td><td>Gives a 10-minute link: you sign in to Gmail and allow Pricer to read mail only. Excel and CSV price lists from emails are then uploaded automatically every 15 minutes.</td></tr>
+    <tr><td><code>mail_status</code></td><td>Shows connected mailboxes: address, whether it works and when Pricer last read it.</td></tr>
+    <tr><td><code>disconnect_mail</code></td><td>Disconnects a mailbox: Pricer withdraws its access at Google and deletes the key. Uploaded price lists stay.</td></tr>
+  </table>
 </section>
 
 <section id="day">
@@ -82,7 +91,7 @@
 <section id="limits">
   <h2>What Pricer doesn't do</h2>
   <ul>
-    <li>It doesn't reply to customers or suppliers and doesn't delete emails.</li>
+    <li>It doesn't reply to customers or suppliers and doesn't delete or mark emails.</li>
     <li>It doesn't look for prices anywhere except your database, heureka.cz and idealo.de.</li>
     <li>It doesn't work out VAT or margin for you: it shows the price as is.</li>
   </ul>
