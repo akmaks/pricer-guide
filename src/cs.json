@@ -64,7 +64,7 @@
  "f.t.search": "Hlavní. Hledá ceny zboží podle názvu, čísla nebo čárového kódu: u vašich dodavatelů i v obchodech na heureka.cz a idealo.de. Zároveň připomene, pokud toto zboží zákazník poptával.",
  "f.t.sources": "Ukáže, kde Pricer hledá ceny naživo a podle čeho: podle názvu nebo čárového kódu.",
  "f.t.submit": "Nahraje ceník z PDF, obrázku nebo textu e-mailu. Každá cena se ověří podle zdrojového textu; pokud se doslova neshoduje, řádek se odmítne.",
- "f.t.suppliers": "Ukáže, jací dodavatelé a obchody jsou v databázi, kolik má každý nabídek a kdy byl poslední ceník.",
+ "f.t.suppliers": "Ukáže, jací dodavatelé a obchody jsou v databázi, kolik má každý nabídek a kdy byl poslední ceník. Dodavatelé, které jste propojili v administraci, se zobrazí jako jeden řádek pod názvem skupiny.",
  "f.t.upload": "Vydá odkaz na 20 minut pro nahrání souboru (do 10 MB), když ho z chatu nelze předat.",
  "f.tools.h": "Nástroje Pricer",
  "f.tools.lead": "Deset nástrojů ve třech skupinách. Žádat je jménem není potřeba: názvy uvádíme, abyste je poznali v odpovědích agenta.",
