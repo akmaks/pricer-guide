@@ -64,7 +64,7 @@
  "f.t.search": "The main one. Finds prices for a product by name, article number or barcode: at your suppliers and in shops on heureka.cz and idealo.de. Also reminds you if a customer asked for this product.",
  "f.t.sources": "Shows where Pricer looks up prices live and by what: name or barcode.",
  "f.t.submit": "Uploads a price list from a PDF, an image or email text. Every price is checked against the source text; if it doesn't match word for word, the row is rejected.",
- "f.t.suppliers": "Shows which suppliers and shops are in the database, how many offers each has and when the last price list arrived.",
+ "f.t.suppliers": "Shows which suppliers and shops are in the database, how many offers each has and when the last price list arrived. Suppliers you linked in the admin panel are shown as one row under the group name.",
  "f.t.upload": "Gives a 20-minute link to upload a file (up to 10 MB) when the chat can't pass the file.",
  "f.tools.h": "Pricer tools",
  "f.tools.lead": "Ten tools in three groups. You don't need to ask for them by name: the names are listed so you can recognise them in the agent's replies.",
