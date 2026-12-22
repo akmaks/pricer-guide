@@ -7,13 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pricer v Claude — návod</title>
-<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+<link rel="stylesheet" href="/guide/style.css">
 </head>
 <body>
 <header class="top"><div class="bar">
   <span class="brand">Pricer<b>.</b></span>
-  <span class="menu"><a href="/pricer-guide/cs">Možnosti</a><a href="/pricer-guide/features/cs">Nástroje</a><a href="/pricer-guide/guide/cs" aria-current="page">Návod</a></span>
-  <span class="lang"><a href="/pricer-guide/guide">RU</a><a href="/pricer-guide/guide/cs" aria-current="page">CS</a><a href="/pricer-guide/guide/en">EN</a></span>
+  <span class="menu"><a href="/cs">Možnosti</a><a href="/features/cs">Nástroje</a><a href="/guide/cs" aria-current="page">Návod</a></span>
+  <span class="lang"><a href="/guide">RU</a><a href="/guide/cs" aria-current="page">CS</a><a href="/guide/en">EN</a></span>
 </div></header>
 
 <div class="wrap">
@@ -32,14 +32,14 @@
   <h2>Připojit Pricer</h2>
   <p class="lead">Jednou. Potřebujete adresu (je níže) a osobní klíč od administrátora. Klíč je heslo: nikomu ho neposílejte a nezobrazujte na sdílené obrazovce.</p>
   <ol class="steps">
-    <li><b class="t">Otevřete nastavení Claude</b>Web claude.ai nebo aplikace: <b>Settings</b>, potom <b>Connectors</b>.<figure class="shot"><img src="/pricer-guide/guide/img/01-connectors.png" alt="Settings → Connectors"><figcaption>Settings → Connectors</figcaption></figure></li>
+    <li><b class="t">Otevřete nastavení Claude</b>Web claude.ai nebo aplikace: <b>Settings</b>, potom <b>Connectors</b>.<figure class="shot"><img src="/guide/img/01-connectors.png" alt="Settings → Connectors"><figcaption>Settings → Connectors</figcaption></figure></li>
     <li><b class="t">Přidejte vlastní konektor</b>Klikněte na <b>Add custom connector</b>. Do pole <b>Name</b> napište <code>Pricer</code>, do pole <b>URL</b> adresu:
       <div class="copy" data-copy="https://YOUR-SERVER/mcp"><span>https://YOUR-SERVER/mcp</span><button data-done="Zkopírováno">Kopírovat</button></div>
-      Klikněte na <b>Add</b>.<figure class="shot"><img src="/pricer-guide/guide/img/02-add-connector.png" alt="Okno Add custom connector s vyplněnými poli"><figcaption>Okno Add custom connector s vyplněnými poli</figcaption></figure>
+      Klikněte na <b>Add</b>.<figure class="shot"><img src="/guide/img/02-add-connector.png" alt="Okno Add custom connector s vyplněnými poli"><figcaption>Okno Add custom connector s vyplněnými poli</figcaption></figure>
       <div class="note">Tlačítko <b>Add custom connector</b> chybí? V pracovních účtech (Team, Enterprise) konektory přidává administrátor — požádejte ho.</div></li>
-    <li><b class="t">Přihlaste se klíčem</b>Klikněte na <b>Connect</b>. Otevře se stránka Pricer (anglicky): vložte klíč do pole a klikněte na <b>Allow</b>. Klíč se zadává jen jednou.<figure class="shot"><img src="/pricer-guide/guide/img/03-login.png" alt="Přihlašovací stránka Pricer"><figcaption>Přihlašovací stránka Pricer</figcaption></figure></li>
-    <li><b class="t">Ověřte, že je Pricer zapnutý</b>V seznamu konektorů musí mít Pricer stav <b>Connected</b>. V novém chatu klikněte na ikonu nástrojů pod polem pro zprávu a zkontrolujte, že je <b>Pricer</b> zapnutý.<figure class="shot"><img src="/pricer-guide/guide/img/04-connected.png" alt="Pricer je připojen"><figcaption>Pricer je připojen</figcaption></figure><figure class="shot"><img src="/pricer-guide/guide/img/05-tools.png" alt="Přepínač Pricer v chatu"><figcaption>Přepínač Pricer v chatu</figcaption></figure></li>
-    <li><b class="t">Vyzkoušejte</b>Napište do chatu:<div class="say"><div class="copy" data-copy="Kteří dodavatelé jsou v Pricer?"><span>Kteří dodavatelé jsou v Pricer?</span><button data-done="Zkopírováno">Kopírovat</button></div></div>Odpovědí bude seznam dodavatelů. Zavináč <code>@</code> není potřeba: stačí, aby byl Pricer zapnutý.<figure class="shot"><img src="/pricer-guide/guide/img/06-check.png" alt="Takto vypadá úspěšná kontrola"><figcaption>Takto vypadá úspěšná kontrola</figcaption></figure></li>
+    <li><b class="t">Přihlaste se klíčem</b>Klikněte na <b>Connect</b>. Otevře se stránka Pricer (anglicky): vložte klíč do pole a klikněte na <b>Allow</b>. Klíč se zadává jen jednou.<figure class="shot"><img src="/guide/img/03-login.png" alt="Přihlašovací stránka Pricer"><figcaption>Přihlašovací stránka Pricer</figcaption></figure></li>
+    <li><b class="t">Ověřte, že je Pricer zapnutý</b>V seznamu konektorů musí mít Pricer stav <b>Connected</b>. V novém chatu klikněte na ikonu nástrojů pod polem pro zprávu a zkontrolujte, že je <b>Pricer</b> zapnutý.<figure class="shot"><img src="/guide/img/04-connected.png" alt="Pricer je připojen"><figcaption>Pricer je připojen</figcaption></figure><figure class="shot"><img src="/guide/img/05-tools.png" alt="Přepínač Pricer v chatu"><figcaption>Přepínač Pricer v chatu</figcaption></figure></li>
+    <li><b class="t">Vyzkoušejte</b>Napište do chatu:<div class="say"><div class="copy" data-copy="Kteří dodavatelé jsou v Pricer?"><span>Kteří dodavatelé jsou v Pricer?</span><button data-done="Zkopírováno">Kopírovat</button></div></div>Odpovědí bude seznam dodavatelů. Zavináč <code>@</code> není potřeba: stačí, aby byl Pricer zapnutý.<figure class="shot"><img src="/guide/img/06-check.png" alt="Takto vypadá úspěšná kontrola"><figcaption>Takto vypadá úspěšná kontrola</figcaption></figure></li>
   </ol>
 </section>
 
@@ -47,13 +47,13 @@
   <h2>Přidat dovednosti</h2>
   <p class="lead">Dovednost je krátká nápověda pro Claude, jak s Pricer správně pracovat. Bez nich to funguje také, ale hůř: tabulky a zprávy vycházejí pokaždé jinak. Potřebujete všechny tři.</p>
   <p>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-search.zip">Hledání cen</a>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-price-lists.zip">Nahrání ceníků</a>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-customer-requests.zip">Poptávky zákazníků</a>
+    <a class="btn" href="/guide/skills/pricer-search.zip">Hledání cen</a>
+    <a class="btn" href="/guide/skills/pricer-price-lists.zip">Nahrání ceníků</a>
+    <a class="btn" href="/guide/skills/pricer-customer-requests.zip">Poptávky zákazníků</a>
   </p>
   <ol class="steps">
     <li><b class="t">Stáhněte tři soubory</b>tlačítky výše. Nerozbalujte je.</li>
-    <li><b class="t">Otevřete Skills</b><b>Settings</b>, potom <b>Capabilities</b>, sekce <b>Skills</b>.<figure class="shot"><img src="/pricer-guide/guide/img/07-skills.png" alt="Settings → Capabilities → Skills"><figcaption>Settings → Capabilities → Skills</figcaption></figure></li>
+    <li><b class="t">Otevřete Skills</b><b>Settings</b>, potom <b>Capabilities</b>, sekce <b>Skills</b>.<figure class="shot"><img src="/guide/img/07-skills.png" alt="Settings → Capabilities → Skills"><figcaption>Settings → Capabilities → Skills</figcaption></figure></li>
     <li><b class="t">Nahrajte každý soubor a zapněte dovednost</b></li>
   </ol>
 </section>
@@ -65,7 +65,7 @@
   <h3>Zjistit ceny</h3>
   <div class="say"><div class="copy" data-copy="Najdi ceny na Redmi Buds 6 Play Black"><span>Najdi ceny na Redmi Buds 6 Play Black</span><button data-done="Zkopírováno">Kopírovat</button></div></div><div class="say"><div class="copy" data-copy="Je nabídka dodavatele na iPhone 16 128GB Black výhodná?"><span>Je nabídka dodavatele na iPhone 16 128GB Black výhodná?</span><button data-done="Zkopírováno">Kopírovat</button></div></div>
   <p>Nejpřesnější je hledání podle čárového kódu: „Porovnej ceny podle čárového kódu 8594…“. Hledání v obchodech trvá 10–40 sekund: počkejte a neposílejte dotaz znovu. Pokud Claude píše, že hledání ještě běží, odpovězte „pokračuj“.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/08-search.png" alt="Odpověď: tabulka seřazená podle ceny v eurech"><figcaption>Odpověď: tabulka seřazená podle ceny v eurech</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/08-search.png" alt="Odpověď: tabulka seřazená podle ceny v eurech"><figcaption>Odpověď: tabulka seřazená podle ceny v eurech</figcaption></figure>
   <table>
     <tr><th>Ve sloupci „Typ“</th><th>Co to je</th></tr>
     <tr><td><b>Dodavatel</b></td><td>Cena z ceníku, obvykle <b>bez DPH</b>, vedle je datum ceníku.</td></tr>
@@ -76,13 +76,13 @@
   <h3>Nahrát ceník dodavatele</h3>
   <div class="say"><div class="copy" data-copy="Najdi v poště poslední ceník od dodavatele a nahraj ho do Pricer"><span>Najdi v poště poslední ceník od dodavatele a nahraj ho do Pricer</span><button data-done="Zkopírováno">Kopírovat</button></div></div>
   <p>Nebo ceník vložte přímo do chatu (text, tabulku, soubor) a napište: „nahraj tento ceník do Pricer, dodavatel — &lt;název&gt;“. Pro hledání v poště musí být pošta připojená ke Claude.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/09-price-list.png" alt="Zpráva: kolik řádků přidáno, aktualizováno a odmítnuto"><figcaption>Zpráva: kolik řádků přidáno, aktualizováno a odmítnuto</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/09-price-list.png" alt="Zpráva: kolik řádků přidáno, aktualizováno a odmítnuto"><figcaption>Zpráva: kolik řádků přidáno, aktualizováno a odmítnuto</figcaption></figure>
   <div class="note"><b>Proč se řádky odmítají.</b> Pricer přijme cenu, jen když je přesně ve zdrojovém ceníku. Pokud je odmítnuto hodně, napište: „pošli ceny přesně jako v ceníku“. Stejný ceník podruhé duplicity nevytvoří.</div>
 
   <h3>Poptávky zákazníků</h3>
   <div class="say"><div class="copy" data-copy="Zkontroluj poštu: kdo ze zákazníků se ptal na cenu?"><span>Zkontroluj poštu: kdo ze zákazníků se ptal na cenu?</span><button data-done="Zkopírováno">Kopírovat</button></div></div><div class="say"><div class="copy" data-copy="Které poptávky zákazníků jsou teď otevřené?"><span>Které poptávky zákazníků jsou teď otevřené?</span><button data-done="Zkopírováno">Kopírovat</button></div></div>
   <p>Pricer 7 dní pamatuje, že se zákazník ptal na cenu. Když hledáte toto zboží nebo nahráváte ceník, kde je, Claude připomene: „u dodavatele S ho mají, čeká na něj zákazník Y“. Zákazníkovi jste odpověděli — řekněte „uzavři poptávku“.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/10-requests.png" alt="Připomenutí zákazníka při hledání"><figcaption>Připomenutí zákazníka při hledání</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/10-requests.png" alt="Připomenutí zákazníka při hledání"><figcaption>Připomenutí zákazníka při hledání</figcaption></figure>
 </section>
 
 <section id="daily">
@@ -109,8 +109,8 @@
 </div>
 
 
-<footer>Pricer</footer>
-<script src="/pricer-guide/guide/app.js"></script>
+<footer>Pricer · <a href="/privacy/cs">Ochrana soukromí</a></footer>
+<script src="/guide/app.js"></script>
 </body>
 </html>
 
