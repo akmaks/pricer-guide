@@ -7,13 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pricer in Claude — guide</title>
-<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+<link rel="stylesheet" href="/guide/style.css">
 </head>
 <body>
 <header class="top"><div class="bar">
   <span class="brand">Pricer<b>.</b></span>
-  <span class="menu"><a href="/pricer-guide/en">Features</a><a href="/pricer-guide/features/en">Tools</a><a href="/pricer-guide/guide/en" aria-current="page">Guide</a></span>
-  <span class="lang"><a href="/pricer-guide/guide">RU</a><a href="/pricer-guide/guide/cs">CS</a><a href="/pricer-guide/guide/en" aria-current="page">EN</a></span>
+  <span class="menu"><a href="/en">Features</a><a href="/features/en">Tools</a><a href="/guide/en" aria-current="page">Guide</a></span>
+  <span class="lang"><a href="/guide">RU</a><a href="/guide/cs">CS</a><a href="/guide/en" aria-current="page">EN</a></span>
 </div></header>
 
 <div class="wrap">
@@ -32,14 +32,14 @@
   <h2>Connect Pricer</h2>
   <p class="lead">Once only. You need the address (below) and your personal key from the administrator. The key is a password: don't forward it or show it on screen.</p>
   <ol class="steps">
-    <li><b class="t">Open Claude settings</b>On claude.ai or in the app: <b>Settings</b>, then <b>Connectors</b>.<figure class="shot"><img src="/pricer-guide/guide/img/01-connectors.png" alt="Settings → Connectors"><figcaption>Settings → Connectors</figcaption></figure></li>
+    <li><b class="t">Open Claude settings</b>On claude.ai or in the app: <b>Settings</b>, then <b>Connectors</b>.<figure class="shot"><img src="/guide/img/01-connectors.png" alt="Settings → Connectors"><figcaption>Settings → Connectors</figcaption></figure></li>
     <li><b class="t">Add your own connector</b>Click <b>Add custom connector</b>. Type <code>Pricer</code> in <b>Name</b> and the address in <b>URL</b>:
       <div class="copy" data-copy="https://YOUR-SERVER/mcp"><span>https://YOUR-SERVER/mcp</span><button data-done="Copied">Copy</button></div>
-      Click <b>Add</b>.<figure class="shot"><img src="/pricer-guide/guide/img/02-add-connector.png" alt="The Add custom connector dialog, filled in"><figcaption>The Add custom connector dialog, filled in</figcaption></figure>
+      Click <b>Add</b>.<figure class="shot"><img src="/guide/img/02-add-connector.png" alt="The Add custom connector dialog, filled in"><figcaption>The Add custom connector dialog, filled in</figcaption></figure>
       <div class="note">No <b>Add custom connector</b> button? In work accounts (Team, Enterprise) connectors are added by the administrator — ask them.</div></li>
-    <li><b class="t">Sign in with your key</b>Click <b>Connect</b>. A Pricer page opens: paste your key into the field and click <b>Allow</b>. You enter the key only once.<figure class="shot"><img src="/pricer-guide/guide/img/03-login.png" alt="The Pricer sign-in page"><figcaption>The Pricer sign-in page</figcaption></figure></li>
-    <li><b class="t">Make sure Pricer is on</b>In the connectors list Pricer should say <b>Connected</b>. In a new chat click the tools icon under the message box and check that <b>Pricer</b> is switched on.<figure class="shot"><img src="/pricer-guide/guide/img/04-connected.png" alt="Pricer is connected"><figcaption>Pricer is connected</figcaption></figure><figure class="shot"><img src="/pricer-guide/guide/img/05-tools.png" alt="The Pricer switch in a chat"><figcaption>The Pricer switch in a chat</figcaption></figure></li>
-    <li><b class="t">Try it</b>Type in the chat:<div class="say"><div class="copy" data-copy="Which suppliers are in Pricer?"><span>Which suppliers are in Pricer?</span><button data-done="Copied">Copy</button></div></div>You will get a list of suppliers. You don't need <code>@</code> in Claude: it is enough that Pricer is switched on.<figure class="shot"><img src="/pricer-guide/guide/img/06-check.png" alt="What a successful check looks like"><figcaption>What a successful check looks like</figcaption></figure></li>
+    <li><b class="t">Sign in with your key</b>Click <b>Connect</b>. A Pricer page opens: paste your key into the field and click <b>Allow</b>. You enter the key only once.<figure class="shot"><img src="/guide/img/03-login.png" alt="The Pricer sign-in page"><figcaption>The Pricer sign-in page</figcaption></figure></li>
+    <li><b class="t">Make sure Pricer is on</b>In the connectors list Pricer should say <b>Connected</b>. In a new chat click the tools icon under the message box and check that <b>Pricer</b> is switched on.<figure class="shot"><img src="/guide/img/04-connected.png" alt="Pricer is connected"><figcaption>Pricer is connected</figcaption></figure><figure class="shot"><img src="/guide/img/05-tools.png" alt="The Pricer switch in a chat"><figcaption>The Pricer switch in a chat</figcaption></figure></li>
+    <li><b class="t">Try it</b>Type in the chat:<div class="say"><div class="copy" data-copy="Which suppliers are in Pricer?"><span>Which suppliers are in Pricer?</span><button data-done="Copied">Copy</button></div></div>You will get a list of suppliers. You don't need <code>@</code> in Claude: it is enough that Pricer is switched on.<figure class="shot"><img src="/guide/img/06-check.png" alt="What a successful check looks like"><figcaption>What a successful check looks like</figcaption></figure></li>
   </ol>
 </section>
 
@@ -47,13 +47,13 @@
   <h2>Add skills</h2>
   <p class="lead">A skill is a short memo that tells Claude how to work with Pricer properly. Everything works without them, but worse: tables and reports come out different each time. You need all three.</p>
   <p>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-search.zip">Price search</a>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-price-lists.zip">Price list upload</a>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-customer-requests.zip">Customer requests</a>
+    <a class="btn" href="/guide/skills/pricer-search.zip">Price search</a>
+    <a class="btn" href="/guide/skills/pricer-price-lists.zip">Price list upload</a>
+    <a class="btn" href="/guide/skills/pricer-customer-requests.zip">Customer requests</a>
   </p>
   <ol class="steps">
     <li><b class="t">Download the three files</b>with the buttons above. Don't unzip them.</li>
-    <li><b class="t">Open Skills</b><b>Settings</b>, then <b>Capabilities</b>, the <b>Skills</b> section.<figure class="shot"><img src="/pricer-guide/guide/img/07-skills.png" alt="Settings → Capabilities → Skills"><figcaption>Settings → Capabilities → Skills</figcaption></figure></li>
+    <li><b class="t">Open Skills</b><b>Settings</b>, then <b>Capabilities</b>, the <b>Skills</b> section.<figure class="shot"><img src="/guide/img/07-skills.png" alt="Settings → Capabilities → Skills"><figcaption>Settings → Capabilities → Skills</figcaption></figure></li>
     <li><b class="t">Upload each file and switch the skill on</b></li>
   </ol>
 </section>
@@ -65,7 +65,7 @@
   <h3>Find prices</h3>
   <div class="say"><div class="copy" data-copy="Find prices for Redmi Buds 6 Play Black"><span>Find prices for Redmi Buds 6 Play Black</span><button data-done="Copied">Copy</button></div></div><div class="say"><div class="copy" data-copy="Is the supplier&#39;s offer for iPhone 16 128GB Black a good one?"><span>Is the supplier&#39;s offer for iPhone 16 128GB Black a good one?</span><button data-done="Copied">Copy</button></div></div>
   <p>Search by barcode is the most accurate: “Compare prices by barcode 8594…”. Searching the shops takes 10–40 seconds: wait, and don't send the request again. If Claude says the search is still running, reply “continue”.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/08-search.png" alt="The answer: a table sorted by price in euros"><figcaption>The answer: a table sorted by price in euros</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/08-search.png" alt="The answer: a table sorted by price in euros"><figcaption>The answer: a table sorted by price in euros</figcaption></figure>
   <table>
     <tr><th>In the “Type” column</th><th>What it is</th></tr>
     <tr><td><b>Supplier</b></td><td>A price-list price, usually <b>excluding VAT</b>, with the price-list date next to it.</td></tr>
@@ -76,13 +76,13 @@
   <h3>Upload a supplier's price list</h3>
   <div class="say"><div class="copy" data-copy="Find the latest price list from the supplier in my email and upload it to Pricer"><span>Find the latest price list from the supplier in my email and upload it to Pricer</span><button data-done="Copied">Copy</button></div></div>
   <p>Or paste the price list straight into the chat (text, a table, a file) and write: “upload this price list to Pricer, supplier — &lt;name&gt;”. To search your email, it must be connected to Claude.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/09-price-list.png" alt="The report: rows added, updated and rejected"><figcaption>The report: rows added, updated and rejected</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/09-price-list.png" alt="The report: rows added, updated and rejected"><figcaption>The report: rows added, updated and rejected</figcaption></figure>
   <div class="note"><b>Why rows are rejected.</b> Pricer takes a price only if it is exactly in the source price list. If many rows are rejected, write: “send the prices exactly as in the price list”. Uploading the same price list twice creates no duplicates.</div>
 
   <h3>Customer requests</h3>
   <div class="say"><div class="copy" data-copy="Check my email: which customers asked for a price?"><span>Check my email: which customers asked for a price?</span><button data-done="Copied">Copy</button></div></div><div class="say"><div class="copy" data-copy="Which customer requests are open right now?"><span>Which customer requests are open right now?</span><button data-done="Copied">Copy</button></div></div>
   <p>Pricer remembers for 7 days that a customer asked for a price. When you search for that product or upload a price list that has it, Claude reminds you: “supplier S has it, customer Y is waiting”. Once you have answered the customer, say “close the request”.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/10-requests.png" alt="A customer reminder shown during a search"><figcaption>A customer reminder shown during a search</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/10-requests.png" alt="A customer reminder shown during a search"><figcaption>A customer reminder shown during a search</figcaption></figure>
 </section>
 
 <section id="daily">
@@ -109,8 +109,8 @@
 </div>
 
 
-<footer>Pricer</footer>
-<script src="/pricer-guide/guide/app.js"></script>
+<footer>Pricer · <a href="/privacy/en">Privacy</a></footer>
+<script src="/guide/app.js"></script>
 </body>
 </html>
 

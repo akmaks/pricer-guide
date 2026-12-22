@@ -15,9 +15,10 @@ import (
 	"strings"
 )
 
-// base is the GitHub Pages project path; mcpURL is a placeholder — the owner gives the real address.
+// base is the path prefix of the site: empty, the site is served at the root of its custom domain (CNAME).
+// mcpURL is a placeholder — the owner gives the real address.
 const (
-	base   = "/pricer-guide"
+	base   = ""
 	mcpURL = "https://YOUR-SERVER/mcp"
 )
 
@@ -27,7 +28,7 @@ var languages = []language{{"ru", "", "RU"}, {"cs", "/cs", "CS"}, {"en", "/en", 
 
 type kind struct{ Name, Title, Base string }
 
-var kinds = []kind{{"home", "home.title", ""}, {"guide", "guide.title", "/guide"}, {"features", "features.title", "/features"}}
+var kinds = []kind{{"home", "home.title", ""}, {"guide", "guide.title", "/guide"}, {"features", "features.title", "/features"}, {"privacy", "privacy.title", "/privacy"}}
 
 func path(k kind, l language) string {
 	if p := k.Base + l.Suffix; p != "" {
@@ -118,7 +119,8 @@ func render(tpl string, k kind, lang language, rawCatalog []byte) (string, error
 	}
 	var buf bytes.Buffer
 	data := map[string]any{"Lang": lang.Code, "Langs": links, "MCPURL": mcpURL, "Kind": k.Name, "Title": k.Title,
-		"HomePath": pathOf("home", lang), "GuidePath": pathOf("guide", lang), "FeaturesPath": pathOf("features", lang)}
+		"HomePath": pathOf("home", lang), "GuidePath": pathOf("guide", lang), "FeaturesPath": pathOf("features", lang),
+		"PrivacyPath": pathOf("privacy", lang)}
 	if err := t.Execute(&buf, data); err != nil {
 		return "", fmt.Errorf("execute: %w", err)
 	}
