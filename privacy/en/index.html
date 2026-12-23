@@ -19,7 +19,7 @@
 <div class="wrap single">
 <main>
 <h1>Privacy policy</h1>
-<p class="lead">Last updated: 22 December 2026.</p>
+<p class="lead">Last updated: 23 December 2026.</p>
 
 <section id="who">
   <h2>Who we are</h2>
@@ -28,12 +28,12 @@
 
 <section id="access">
   <h2>What Pricer reads in your mailbox</h2>
-  <p>When you connect a Gmail mailbox, Pricer asks Google for read-only access (<code>gmail.readonly</code>) and for your email address. Pricer reads new messages only to find supplier price lists: attached tables (XLSX, XLS, CSV), PDF files and images, and prices written in the message text. Pricer never sends, deletes, moves, labels or marks messages as read.</p>
+  <p>When you connect a Gmail mailbox, Pricer asks Google for read-only access (<code>gmail.readonly</code>) and for your email address. When you connect Outlook, Pricer asks Microsoft for read-only access (<code>Mail.Read</code>) and for your email address, and reads the Inbox folder. Pricer reads new messages only to find supplier price lists: attached tables (XLSX, XLS, CSV), PDF files and images, and prices written in the message text. Pricer never sends, deletes, moves, labels or marks messages as read.</p>
 </section>
 
 <section id="store">
   <h2>What Pricer stores</h2>
-  <p>Price list rows taken from the messages, the sender's domain, the message ID and date, and the processing status of each message. Message texts are not stored. The access token from Google is stored encrypted (AES-256-GCM) and is used only to read your mailbox for you. Each customer's data is kept separate, and no customer can see another customer's data.</p>
+  <p>Price list rows taken from the messages, the sender's domain, the message ID and date, and the processing status of each message. Message texts are not stored. The access token from Google or Microsoft is stored encrypted (AES-256-GCM) and is used only to read your mailbox for you. Each customer's data is kept separate, and no customer can see another customer's data.</p>
 </section>
 
 <section id="share">
@@ -44,7 +44,7 @@
 
 <section id="delete">
   <h2>How to disconnect and delete data</h2>
-  <p>Disconnect the mailbox in the Pricer admin panel: the access token is revoked at Google and deleted at Pricer. You can also remove access at any time on <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. To delete all data Pricer holds about your mailbox, write to <a href="mailto:pricer.cloud.support@gmail.com">pricer.cloud.support@gmail.com</a>; we delete it within 30 days.</p>
+  <p>Disconnect the mailbox in the Pricer admin panel: the access token is deleted at Pricer and revoked at Google. Microsoft does not let an app withdraw its own permission, so for Outlook please remove it yourself. You can remove access at any time: Google — <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, personal Outlook — <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>, Microsoft 365 work account — <a href="https://myapps.microsoft.com">myapps.microsoft.com</a>. To delete all data Pricer holds about your mailbox, write to <a href="mailto:pricer.cloud.support@gmail.com">pricer.cloud.support@gmail.com</a>; we delete it within 30 days.</p>
 </section>
 
 <section id="contact">

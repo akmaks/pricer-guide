@@ -19,7 +19,7 @@
 <div class="wrap single">
 <main>
 <h1>Политика конфиденциальности</h1>
-<p class="lead">Обновлено 22 декабря 2026 года.</p>
+<p class="lead">Обновлено 23 декабря 2026 года.</p>
 
 <section id="who">
   <h2>Кто мы</h2>
@@ -28,12 +28,12 @@
 
 <section id="access">
   <h2>Что Pricer читает в почте</h2>
-  <p>При подключении ящика Gmail Pricer запрашивает у Google доступ только на чтение (<code>gmail.readonly</code>) и ваш адрес. Новые письма Pricer читает только ради прайсов поставщиков: вложенные таблицы (XLSX, XLS, CSV), PDF и картинки, цены в тексте письма. Pricer не отправляет, не удаляет, не перемещает письма, не ставит метки и отметку «прочитано».</p>
+  <p>При подключении ящика Gmail Pricer запрашивает у Google доступ только на чтение (<code>gmail.readonly</code>) и ваш адрес, а при подключении Outlook у Microsoft — доступ только на чтение (<code>Mail.Read</code>) и ваш адрес; в Outlook читается папка «Входящие». Новые письма Pricer читает только ради прайсов поставщиков: вложенные таблицы (XLSX, XLS, CSV), PDF и картинки, цены в тексте письма. Pricer не отправляет, не удаляет, не перемещает письма, не ставит метки и отметку «прочитано».</p>
 </section>
 
 <section id="store">
   <h2>Что Pricer хранит</h2>
-  <p>Строки прайсов из писем, домен отправителя, идентификатор и дату письма, статус обработки. Тексты писем не хранятся. Токен доступа от Google хранится зашифрованным (AES-256-GCM) и нужен только для чтения вашего ящика. Данные каждого клиента хранятся отдельно, другие клиенты их не видят.</p>
+  <p>Строки прайсов из писем, домен отправителя, идентификатор и дату письма, статус обработки. Тексты писем не хранятся. Токен доступа от Google или Microsoft хранится зашифрованным (AES-256-GCM) и нужен только для чтения вашего ящика. Данные каждого клиента хранятся отдельно, другие клиенты их не видят.</p>
 </section>
 
 <section id="share">
@@ -44,7 +44,7 @@
 
 <section id="delete">
   <h2>Как отключить почту и удалить данные</h2>
-  <p>Отключите ящик в админке Pricer: токен отзывается у Google и удаляется у нас. Доступ можно убрать и самому на <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Чтобы удалить все данные о вашем ящике, напишите на <a href="mailto:pricer.cloud.support@gmail.com">pricer.cloud.support@gmail.com</a> — удалим в течение 30 дней.</p>
+  <p>Отключите ящик в админке Pricer: токен удаляется у нас и отзывается у Google. Microsoft не даёт приложению отозвать разрешение, поэтому для Outlook снимите его сами. Доступ можно убрать и самому: Google — <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, личный Outlook — <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>, рабочий Microsoft 365 — <a href="https://myapps.microsoft.com">myapps.microsoft.com</a>. Чтобы удалить все данные о вашем ящике, напишите на <a href="mailto:pricer.cloud.support@gmail.com">pricer.cloud.support@gmail.com</a> — удалим в течение 30 дней.</p>
 </section>
 
 <section id="contact">
