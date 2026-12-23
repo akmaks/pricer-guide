@@ -7,13 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pricer в Claude — инструкция</title>
-<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+<link rel="stylesheet" href="/guide/style.css">
 </head>
 <body>
 <header class="top"><div class="bar">
   <span class="brand">Pricer<b>.</b></span>
-  <span class="menu"><a href="/pricer-guide/">Возможности</a><a href="/pricer-guide/features">Инструменты</a><a href="/pricer-guide/guide" aria-current="page">Инструкция</a></span>
-  <span class="lang"><a href="/pricer-guide/guide" aria-current="page">RU</a><a href="/pricer-guide/guide/cs">CS</a><a href="/pricer-guide/guide/en">EN</a></span>
+  <span class="menu"><a href="/">Возможности</a><a href="/features">Инструменты</a><a href="/guide" aria-current="page">Инструкция</a></span>
+  <span class="lang"><a href="/guide" aria-current="page">RU</a><a href="/guide/cs">CS</a><a href="/guide/en">EN</a></span>
 </div></header>
 
 <div class="wrap">
@@ -32,14 +32,14 @@
   <h2>Подключить Pricer</h2>
   <p class="lead">Один раз. Понадобятся адрес (он ниже) и ваш личный ключ от администратора. Ключ — это пароль: никому не пересылайте и не показывайте на экране.</p>
   <ol class="steps">
-    <li><b class="t">Откройте настройки Claude</b>Сайт claude.ai или приложение: <b>Settings</b>, затем <b>Connectors</b>.<figure class="shot"><img src="/pricer-guide/guide/img/01-connectors.png" alt="Settings → Connectors"><figcaption>Settings → Connectors</figcaption></figure></li>
+    <li><b class="t">Откройте настройки Claude</b>Сайт claude.ai или приложение: <b>Settings</b>, затем <b>Connectors</b>.<figure class="shot"><img src="/guide/img/01-connectors.png" alt="Settings → Connectors"><figcaption>Settings → Connectors</figcaption></figure></li>
     <li><b class="t">Добавьте свой коннектор</b>Нажмите <b>Add custom connector</b>. В поле <b>Name</b> впишите <code>Pricer</code>, в поле <b>URL</b> — адрес:
       <div class="copy" data-copy="https://YOUR-SERVER/mcp"><span>https://YOUR-SERVER/mcp</span><button data-done="Скопировано">Скопировать</button></div>
-      Нажмите <b>Add</b>.<figure class="shot"><img src="/pricer-guide/guide/img/02-add-connector.png" alt="Окно Add custom connector с заполненными полями"><figcaption>Окно Add custom connector с заполненными полями</figcaption></figure>
+      Нажмите <b>Add</b>.<figure class="shot"><img src="/guide/img/02-add-connector.png" alt="Окно Add custom connector с заполненными полями"><figcaption>Окно Add custom connector с заполненными полями</figcaption></figure>
       <div class="note">Нет кнопки <b>Add custom connector</b>? В рабочих аккаунтах (Team, Enterprise) коннекторы добавляет администратор — попросите его.</div></li>
-    <li><b class="t">Войдите ключом</b>Нажмите <b>Connect</b>. Откроется страница Pricer (она на английском): вставьте ключ в поле и нажмите <b>Allow</b>. Ключ вводится один раз.<figure class="shot"><img src="/pricer-guide/guide/img/03-login.png" alt="Страница входа Pricer"><figcaption>Страница входа Pricer</figcaption></figure></li>
-    <li><b class="t">Убедитесь, что Pricer включён</b>В списке коннекторов у Pricer должно быть <b>Connected</b>. В новом чате нажмите на значок инструментов под полем ввода и проверьте, что <b>Pricer</b> включён.<figure class="shot"><img src="/pricer-guide/guide/img/04-connected.png" alt="Pricer подключён"><figcaption>Pricer подключён</figcaption></figure><figure class="shot"><img src="/pricer-guide/guide/img/05-tools.png" alt="Переключатель Pricer в чате"><figcaption>Переключатель Pricer в чате</figcaption></figure></li>
-    <li><b class="t">Проверьте</b>Напишите в чате:<div class="say"><div class="copy" data-copy="Какие поставщики есть в Pricer?"><span>Какие поставщики есть в Pricer?</span><button data-done="Скопировано">Скопировать</button></div></div>В ответ придёт список поставщиков. Знак <code>@</code> в Claude не нужен: достаточно, чтобы Pricer был включён.<figure class="shot"><img src="/pricer-guide/guide/img/06-check.png" alt="Так выглядит успешная проверка"><figcaption>Так выглядит успешная проверка</figcaption></figure></li>
+    <li><b class="t">Войдите ключом</b>Нажмите <b>Connect</b>. Откроется страница Pricer (она на английском): вставьте ключ в поле и нажмите <b>Allow</b>. Ключ вводится один раз.<figure class="shot"><img src="/guide/img/03-login.png" alt="Страница входа Pricer"><figcaption>Страница входа Pricer</figcaption></figure></li>
+    <li><b class="t">Убедитесь, что Pricer включён</b>В списке коннекторов у Pricer должно быть <b>Connected</b>. В новом чате нажмите на значок инструментов под полем ввода и проверьте, что <b>Pricer</b> включён.<figure class="shot"><img src="/guide/img/04-connected.png" alt="Pricer подключён"><figcaption>Pricer подключён</figcaption></figure><figure class="shot"><img src="/guide/img/05-tools.png" alt="Переключатель Pricer в чате"><figcaption>Переключатель Pricer в чате</figcaption></figure></li>
+    <li><b class="t">Проверьте</b>Напишите в чате:<div class="say"><div class="copy" data-copy="Какие поставщики есть в Pricer?"><span>Какие поставщики есть в Pricer?</span><button data-done="Скопировано">Скопировать</button></div></div>В ответ придёт список поставщиков. Знак <code>@</code> в Claude не нужен: достаточно, чтобы Pricer был включён.<figure class="shot"><img src="/guide/img/06-check.png" alt="Так выглядит успешная проверка"><figcaption>Так выглядит успешная проверка</figcaption></figure></li>
   </ol>
 </section>
 
@@ -47,13 +47,13 @@
   <h2>Добавить навыки</h2>
   <p class="lead">Навык — короткая памятка для Claude, как правильно работать с Pricer. Без них всё работает, но хуже: таблицы и отчёты получаются разные от раза к разу. Нужны все три.</p>
   <p>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-search.zip">Поиск цен</a>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-price-lists.zip">Загрузка прайсов</a>
-    <a class="btn" href="/pricer-guide/guide/skills/pricer-customer-requests.zip">Запросы клиентов</a>
+    <a class="btn" href="/guide/skills/pricer-search.zip">Поиск цен</a>
+    <a class="btn" href="/guide/skills/pricer-price-lists.zip">Загрузка прайсов</a>
+    <a class="btn" href="/guide/skills/pricer-customer-requests.zip">Запросы клиентов</a>
   </p>
   <ol class="steps">
     <li><b class="t">Скачайте три файла</b>кнопками выше. Не распаковывайте их.</li>
-    <li><b class="t">Откройте Skills</b><b>Settings</b>, затем <b>Capabilities</b>, раздел <b>Skills</b>.<figure class="shot"><img src="/pricer-guide/guide/img/07-skills.png" alt="Settings → Capabilities → Skills"><figcaption>Settings → Capabilities → Skills</figcaption></figure></li>
+    <li><b class="t">Откройте Skills</b><b>Settings</b>, затем <b>Capabilities</b>, раздел <b>Skills</b>.<figure class="shot"><img src="/guide/img/07-skills.png" alt="Settings → Capabilities → Skills"><figcaption>Settings → Capabilities → Skills</figcaption></figure></li>
     <li><b class="t">Загрузите каждый файл и включите навык</b></li>
   </ol>
 </section>
@@ -65,7 +65,7 @@
   <h3>Узнать цены</h3>
   <div class="say"><div class="copy" data-copy="Найди цены на Redmi Buds 6 Play Black"><span>Найди цены на Redmi Buds 6 Play Black</span><button data-done="Скопировано">Скопировать</button></div></div><div class="say"><div class="copy" data-copy="Выгодно ли предложение поставщика на iPhone 16 128GB Black?"><span>Выгодно ли предложение поставщика на iPhone 16 128GB Black?</span><button data-done="Скопировано">Скопировать</button></div></div>
   <p>Самый точный поиск — по штрихкоду: «Сравни цены по штрихкоду 8594…». Поиск по магазинам идёт 10–40 секунд: подождите, заново не отправляйте. Если Claude пишет, что поиск ещё идёт, ответьте «продолжи».</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/08-search.png" alt="Ответ: таблица, отсортированная по цене в евро"><figcaption>Ответ: таблица, отсортированная по цене в евро</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/08-search.png" alt="Ответ: таблица, отсортированная по цене в евро"><figcaption>Ответ: таблица, отсортированная по цене в евро</figcaption></figure>
   <table>
     <tr><th>В колонке «Тип»</th><th>Что это</th></tr>
     <tr><td><b>Поставщик</b></td><td>Цена из прайса, обычно <b>без НДС</b>, рядом дата прайса.</td></tr>
@@ -76,17 +76,17 @@
   <h3>Загрузить прайс поставщика</h3>
   <div class="say"><div class="copy" data-copy="Найди в почте последний прайс от поставщика и загрузи в Pricer"><span>Найди в почте последний прайс от поставщика и загрузи в Pricer</span><button data-done="Скопировано">Скопировать</button></div></div>
   <p>Или вставьте прайс прямо в чат (текст, таблицу, файл) и напишите: «загрузи этот прайс в Pricer, поставщик — &lt;название&gt;». Для поиска в почте она должна быть подключена к Claude.</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/09-price-list.png" alt="Отчёт: сколько строк добавлено, обновлено и отклонено"><figcaption>Отчёт: сколько строк добавлено, обновлено и отклонено</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/09-price-list.png" alt="Отчёт: сколько строк добавлено, обновлено и отклонено"><figcaption>Отчёт: сколько строк добавлено, обновлено и отклонено</figcaption></figure>
   <div class="note"><b>Почему строки отклоняются.</b> Pricer берёт цену, только если она в точности есть в исходном прайсе. Если отклонено много, напишите: «отправь цены точно как в прайсе». Тот же прайс второй раз дублей не создаст.</div>
 
-  <h3>Подключить Gmail к Pricer</h3>
-  <p>Напишите: «подключи мою почту к Pricer». Агент пришлёт ссылку — откройте её в течение 10 минут, нажмите «Continue to Google», войдите в Gmail и разрешите <b>просмотр писем</b>. Появится страница «Mailbox connected». Дальше прайсы Excel и CSV из писем поставщиков загружаются сами, каждые 15 минут, даже когда чат закрыт.</p>
-  <div class="note">Pricer только читает: не отправляет, не удаляет и не помечает письма. Проверить — «какие ящики подключены к Pricer?», отключить — «отключи почту от Pricer». Ссылка одноразовая: если видите «Link expired», попросите новую. Нет такой возможности в чате — спросите администратора. Подключить и удалить ящик можно и в админке Pricer, раздел «Источники»: «Подключить Gmail» — вход в Google — возврат в админку.</div>
+  <h3>Подключить Gmail или Outlook к Pricer</h3>
+  <p>Напишите: «подключи мою почту к Pricer» (или «подключи мой Outlook к Pricer»). Агент пришлёт ссылку — откройте её в течение 10 минут, нажмите «Continue to Google» или «Continue to Microsoft», войдите в почту и разрешите <b>просмотр писем</b>. Появится страница «Mailbox connected». Дальше прайсы Excel и CSV из писем поставщиков загружаются сами, каждые 15 минут, даже когда чат закрыт.</p>
+  <div class="note">Pricer только читает: не отправляет, не удаляет и не помечает письма. Проверить — «какие ящики подключены к Pricer?», отключить — «отключи почту от Pricer». Ссылка одноразовая: если видите «Link expired», попросите новую. Нет такой возможности в чате — спросите администратора. Подключить и удалить ящик можно и в админке Pricer, раздел «Источники»: «Подключить Gmail» или «Подключить Outlook» — вход в Google или Microsoft — возврат в админку. Рабочий ящик Microsoft 365 может попросить одобрение администратора вашей организации.</div>
 
   <h3>Запросы клиентов</h3>
   <div class="say"><div class="copy" data-copy="Проверь почту: кто из клиентов просил цену?"><span>Проверь почту: кто из клиентов просил цену?</span><button data-done="Скопировано">Скопировать</button></div></div><div class="say"><div class="copy" data-copy="Какие запросы клиентов сейчас открыты?"><span>Какие запросы клиентов сейчас открыты?</span><button data-done="Скопировано">Скопировать</button></div></div>
   <p>Pricer 7 дней помнит, что клиент просил цену. Когда вы ищете этот товар или загружаете прайс, где он есть, Claude напомнит: «у поставщика S он есть, его ждёт клиент Y». Ответили клиенту — скажите «закрой запрос».</p>
-  <figure class="shot"><img src="/pricer-guide/guide/img/10-requests.png" alt="Напоминание о клиенте при поиске"><figcaption>Напоминание о клиенте при поиске</figcaption></figure>
+  <figure class="shot"><img src="/guide/img/10-requests.png" alt="Напоминание о клиенте при поиске"><figcaption>Напоминание о клиенте при поиске</figcaption></figure>
 </section>
 
 <section id="daily">
@@ -113,8 +113,8 @@
 </div>
 
 
-<footer>Pricer</footer>
-<script src="/pricer-guide/guide/app.js"></script>
+<footer>Pricer · <a href="/privacy">Конфиденциальность</a></footer>
+<script src="/guide/app.js"></script>
 </body>
 </html>
 

@@ -7,13 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pricer — features and tools in plain words</title>
-<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+<link rel="stylesheet" href="/guide/style.css">
 </head>
 <body>
 <header class="top"><div class="bar">
   <span class="brand">Pricer<b>.</b></span>
-  <span class="menu"><a href="/pricer-guide/en">Features</a><a href="/pricer-guide/features/en" aria-current="page">Tools</a><a href="/pricer-guide/guide/en">Guide</a></span>
-  <span class="lang"><a href="/pricer-guide/features">RU</a><a href="/pricer-guide/features/cs">CS</a><a href="/pricer-guide/features/en" aria-current="page">EN</a></span>
+  <span class="menu"><a href="/en">Features</a><a href="/features/en" aria-current="page">Tools</a><a href="/guide/en">Guide</a></span>
+  <span class="lang"><a href="/features">RU</a><a href="/features/cs">CS</a><a href="/features/en" aria-current="page">EN</a></span>
 </div></header>
 
 <div class="wrap single">
@@ -28,7 +28,7 @@
     <li><b class="t">The agent picks the tools</b>It decides what to use and in what order: find prices, read an email, upload a price list, remind you about a customer.</li>
     <li><b class="t">Pricer answers with verified data</b>The agent turns the answers into a table in euros and explains it. If needed, it keeps going: clarifies, compares, drafts a reply to the customer.</li>
   </ol>
-  <div class="note"><b>Email and files stay with the agent.</b> If you connected your email or gave a file, the agent reads it, and Pricer receives only the price list rows or the request text. If you connected Gmail to Pricer itself, it only reads price list attachments. Pricer never sends or deletes anything.</div>
+  <div class="note"><b>Email and files stay with the agent.</b> If you connected your email or gave a file, the agent reads it, and Pricer receives only the price list rows or the request text. If you connected Gmail or Outlook to Pricer itself, it only reads price list attachments. Pricer never sends or deletes anything.</div>
 </section>
 
 <section id="gives">
@@ -50,7 +50,7 @@
   <table>
     <tr><th>Tool</th><th>What it does</th></tr>
     <tr><td><code>search_offers</code></td><td>The main one. Finds prices for a product by name, article number or barcode: at your suppliers and in shops on heureka.cz and idealo.de. Also reminds you if a customer asked for this product.</td></tr>
-    <tr><td><code>list_suppliers</code></td><td>Shows which suppliers and shops are in the database, how many offers each has and when the last price list arrived.</td></tr>
+    <tr><td><code>list_suppliers</code></td><td>Shows which suppliers and shops are in the database, how many offers each has and when the last price list arrived. Suppliers you linked in the admin panel are shown as one row under the group name.</td></tr>
     <tr><td><code>list_sources</code></td><td>Shows where Pricer looks up prices live and by what: name or barcode.</td></tr>
   </table>
 
@@ -75,9 +75,9 @@
   <p>Available once mail connection is enabled for your company.</p>
   <table>
     <tr><th>Tool</th><th>What it does</th></tr>
-    <tr><td><code>connect_mail</code></td><td>Gives a 10-minute link: you sign in to Gmail and allow Pricer to read mail only. Excel and CSV price lists from emails are then uploaded automatically every 15 minutes.</td></tr>
+    <tr><td><code>connect_mail</code></td><td>Gives a 10-minute link: you sign in to Gmail or Outlook and allow Pricer to read mail only. Excel and CSV price lists from emails are then uploaded automatically every 15 minutes.</td></tr>
     <tr><td><code>mail_status</code></td><td>Shows connected mailboxes: address, whether it works and when Pricer last read it.</td></tr>
-    <tr><td><code>disconnect_mail</code></td><td>Disconnects a mailbox: Pricer withdraws its access at Google and deletes the key. Uploaded price lists stay.</td></tr>
+    <tr><td><code>disconnect_mail</code></td><td>Disconnects a mailbox: Pricer deletes the key and withdraws its access at Google; for Outlook you remove the permission in your Microsoft account. Uploaded price lists stay.</td></tr>
   </table>
 </section>
 
@@ -100,13 +100,13 @@
 <section id="start">
   <h2>Start with the guide</h2>
   <p class="lead">Connecting takes about three minutes. Your personal key comes from the administrator.</p>
-  <p><a class="btn" href="/pricer-guide/guide/en">How to connect</a></p>
+  <p><a class="btn" href="/guide/en">How to connect</a></p>
 </section>
 </main>
 </div>
 
-<footer>Pricer</footer>
-<script src="/pricer-guide/guide/app.js"></script>
+<footer>Pricer · <a href="/privacy/en">Privacy</a></footer>
+<script src="/guide/app.js"></script>
 </body>
 </html>
 

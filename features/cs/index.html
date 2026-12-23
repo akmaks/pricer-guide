@@ -7,13 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pricer — možnosti a nástroje jednoduše</title>
-<link rel="stylesheet" href="/pricer-guide/guide/style.css">
+<link rel="stylesheet" href="/guide/style.css">
 </head>
 <body>
 <header class="top"><div class="bar">
   <span class="brand">Pricer<b>.</b></span>
-  <span class="menu"><a href="/pricer-guide/cs">Možnosti</a><a href="/pricer-guide/features/cs" aria-current="page">Nástroje</a><a href="/pricer-guide/guide/cs">Návod</a></span>
-  <span class="lang"><a href="/pricer-guide/features">RU</a><a href="/pricer-guide/features/cs" aria-current="page">CS</a><a href="/pricer-guide/features/en">EN</a></span>
+  <span class="menu"><a href="/cs">Možnosti</a><a href="/features/cs" aria-current="page">Nástroje</a><a href="/guide/cs">Návod</a></span>
+  <span class="lang"><a href="/features">RU</a><a href="/features/cs" aria-current="page">CS</a><a href="/features/en">EN</a></span>
 </div></header>
 
 <div class="wrap single">
@@ -28,7 +28,7 @@
     <li><b class="t">Agent vybere nástroje</b>Sám rozhodne, co a v jakém pořadí použít: najít ceny, přečíst e-mail, nahrát ceník, připomenout zákazníka.</li>
     <li><b class="t">Pricer odpoví ověřenými daty</b>Agent z odpovědí složí tabulku v eurech a vysvětlí ji. Podle potřeby pokračuje: upřesní, porovná, připraví odpověď zákazníkovi.</li>
   </ol>
-  <div class="note"><b>E-maily a soubory zůstávají u agenta.</b> Pokud jste agentovi připojili poštu nebo dali soubor, e-mail čte on a Pricer dostane jen řádky ceníku nebo text poptávky. Pokud jste Gmail připojili přímo k Priceru, čte jen přílohy s ceníky. Pricer nic neodesílá ani nemaže.</div>
+  <div class="note"><b>E-maily a soubory zůstávají u agenta.</b> Pokud jste agentovi připojili poštu nebo dali soubor, e-mail čte on a Pricer dostane jen řádky ceníku nebo text poptávky. Pokud jste Gmail nebo Outlook připojili přímo k Priceru, čte jen přílohy s ceníky. Pricer nic neodesílá ani nemaže.</div>
 </section>
 
 <section id="gives">
@@ -50,7 +50,7 @@
   <table>
     <tr><th>Nástroj</th><th>Co dělá</th></tr>
     <tr><td><code>search_offers</code></td><td>Hlavní. Hledá ceny zboží podle názvu, čísla nebo čárového kódu: u vašich dodavatelů i v obchodech na heureka.cz a idealo.de. Zároveň připomene, pokud toto zboží zákazník poptával.</td></tr>
-    <tr><td><code>list_suppliers</code></td><td>Ukáže, jací dodavatelé a obchody jsou v databázi, kolik má každý nabídek a kdy byl poslední ceník.</td></tr>
+    <tr><td><code>list_suppliers</code></td><td>Ukáže, jací dodavatelé a obchody jsou v databázi, kolik má každý nabídek a kdy byl poslední ceník. Dodavatelé, které jste propojili v administraci, se zobrazí jako jeden řádek pod názvem skupiny.</td></tr>
     <tr><td><code>list_sources</code></td><td>Ukáže, kde Pricer hledá ceny naživo a podle čeho: podle názvu nebo čárového kódu.</td></tr>
   </table>
 
@@ -75,9 +75,9 @@
   <p>Objeví se, když je připojení pošty pro vaši firmu zapnuté.</p>
   <table>
     <tr><th>Nástroj</th><th>Co dělá</th></tr>
-    <tr><td><code>connect_mail</code></td><td>Dá odkaz na 10 minut: přihlásíte se do Gmailu a povolíte Priceru e-maily jen číst. Ceníky v Excelu a CSV z e-mailů se pak nahrávají samy, každých 15 minut.</td></tr>
+    <tr><td><code>connect_mail</code></td><td>Dá odkaz na 10 minut: přihlásíte se do Gmailu nebo Outlooku a povolíte Priceru e-maily jen číst. Ceníky v Excelu a CSV z e-mailů se pak nahrávají samy, každých 15 minut.</td></tr>
     <tr><td><code>mail_status</code></td><td>Ukáže připojené schránky: adresu, zda fungují a kdy je Pricer naposledy četl.</td></tr>
-    <tr><td><code>disconnect_mail</code></td><td>Odpojí schránku: Pricer odvolá přístup u Googlu a smaže klíč. Nahrané ceníky zůstanou.</td></tr>
+    <tr><td><code>disconnect_mail</code></td><td>Odpojí schránku: Pricer smaže klíč a odvolá přístup u Googlu; u Outlooku oprávnění odeberete sami v účtu Microsoft. Nahrané ceníky zůstanou.</td></tr>
   </table>
 </section>
 
@@ -100,13 +100,13 @@
 <section id="start">
   <h2>Začněte návodem</h2>
   <p class="lead">Připojení zabere asi tři minuty. Osobní klíč vám předá administrátor.</p>
-  <p><a class="btn" href="/pricer-guide/guide/cs">Jak se připojit</a></p>
+  <p><a class="btn" href="/guide/cs">Jak se připojit</a></p>
 </section>
 </main>
 </div>
 
-<footer>Pricer</footer>
-<script src="/pricer-guide/guide/app.js"></script>
+<footer>Pricer · <a href="/privacy/cs">Ochrana soukromí</a></footer>
+<script src="/guide/app.js"></script>
 </body>
 </html>
 
