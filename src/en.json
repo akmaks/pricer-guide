@@ -146,7 +146,7 @@
  "use.h": "How to use it",
  "use.lead": "Write in plain words. Three main scenarios.",
  "use.mail.h": "Connect Gmail to Pricer",
- "use.mail.note": "Pricer only reads: it never sends, deletes or marks email. To check — “which mailboxes are connected to Pricer?”, to disconnect — “disconnect my mail from Pricer”. The link works once: if you see “Link expired”, ask for a new one. If the chat doesn't offer this, ask your administrator.",
+ "use.mail.note": "Pricer only reads: it never sends, deletes or marks email. To check — “which mailboxes are connected to Pricer?”, to disconnect — “disconnect my mail from Pricer”. The link works once: if you see “Link expired”, ask for a new one. If the chat doesn't offer this, ask your administrator. You can also connect and remove a mailbox in the Pricer admin, section “Sources”: “Connect Gmail” → sign in to Google → back to the admin.",
  "use.mail.p": "Say: “connect my mail to Pricer”. The agent sends a link — open it within 10 minutes, click “Continue to Google”, sign in to Gmail and allow <b>reading email</b>. You'll see the “Mailbox connected” page. Excel and CSV price lists from suppliers are then uploaded automatically every 15 minutes, even when the chat is closed.",
  "use.prices.h": "Find prices",
  "use.prices.p": "Search by barcode is the most accurate: “Compare prices by barcode 8594…”. Searching the shops takes 10–40 seconds: wait, and don't send the request again. If Claude says the search is still running, reply “continue”.",
