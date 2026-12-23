@@ -146,7 +146,7 @@
  "use.h": "Jak Pricer používat",
  "use.lead": "Pište běžnou řečí. Tři hlavní scénáře.",
  "use.mail.h": "Připojit Gmail k Priceru",
- "use.mail.note": "Pricer jen čte: neodesílá, nemaže ani neoznačuje e-maily. Kontrola — „které schránky jsou připojené k Priceru?“, odpojení — „odpoj poštu od Priceru“. Odkaz je jednorázový: když uvidíte „Link expired“, požádejte o nový. Pokud tu možnost v chatu nemáte, zeptejte se správce.",
+ "use.mail.note": "Pricer jen čte: neodesílá, nemaže ani neoznačuje e-maily. Kontrola — „které schránky jsou připojené k Priceru?“, odpojení — „odpoj poštu od Priceru“. Odkaz je jednorázový: když uvidíte „Link expired“, požádejte o nový. Pokud tu možnost v chatu nemáte, zeptejte se správce. Schránku lze připojit a odebrat i v administraci Pricer, sekce „Zdroje“: „Připojit Gmail“ → přihlášení do Googlu → zpět do administrace.",
  "use.mail.p": "Napište: „připoj můj e-mail k Priceru“. Agent pošle odkaz — otevřete ho do 10 minut, klikněte na „Continue to Google“, přihlaste se do Gmailu a povolte <b>čtení e-mailů</b>. Objeví se stránka „Mailbox connected“. Ceníky v Excelu a CSV od dodavatelů se pak nahrávají samy, každých 15 minut, i když je chat zavřený.",
  "use.prices.h": "Zjistit ceny",
  "use.prices.p": "Nejpřesnější je hledání podle čárového kódu: „Porovnej ceny podle čárového kódu 8594…“. Hledání v obchodech trvá 10–40 sekund: počkejte a neposílejte dotaz znovu. Pokud Claude píše, že hledání ještě běží, odpovězte „pokračuj“.",
